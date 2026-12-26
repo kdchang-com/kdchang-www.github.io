@@ -2,6 +2,7 @@
 title: 關於 LLMs 大型語言模型微調（Fine-tuning）入門教學
 date: 2024-05-26 11:33:41
 authors: kdchang
+description: 什麼是大型語言模型微調（Fine-tuning）？用簡單的例子說明如何以特定領域的資料再訓練現有模型，讓它在教育、醫療、法律或客服等領域回答得更準確，並附上參考文件。
 tags: 
     - 生成式 AI
     - GenAI

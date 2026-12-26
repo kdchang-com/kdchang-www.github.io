@@ -2,6 +2,7 @@
 title: 產品經理（Product Manager, PM）面試學習筆記 - [1] 總覽
 date: 2024-05-25 11:33:41
 authors: kdchang
+description: 產品經理（PM）面試學習筆記總覽：從面試官的角度談 PM 面試設計，並整理常見面試問題、入職前 30 天該做的事與競品分析等參考資料。
 tags: 
     - product
     - Product Manager

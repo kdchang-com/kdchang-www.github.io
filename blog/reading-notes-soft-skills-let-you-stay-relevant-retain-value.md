@@ -6,8 +6,6 @@ description: 當我們以為只要技能夠硬，職場就能一路順遂，現�
 cover: https://www.kdchang.com/img/posts/reading-notes-soft-skills-let-you-stay-relevant-retain-value-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
-  - 每天都能做的「注意力鍊金術」，讓你心想事成
   - 閱讀心得
   - 閱讀學習
   - 閱讀筆記

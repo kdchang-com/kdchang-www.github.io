@@ -6,7 +6,6 @@ description: 在現代生活中，壓力幾乎是無處不在的存在，而本�
 cover: https://www.kdchang.com/img/posts/reading-notes-when-stress-knocks-on-your-door-stress-management-and-resiliency-traning-program-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
   - 哈佛醫學院的SMART壓力管理訓練
   - 閱讀心得
   - 閱讀學習

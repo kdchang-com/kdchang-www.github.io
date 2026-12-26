@@ -6,8 +6,6 @@ description: 《高收入的能力，學校沒教》是李尚龍繼《你只是�
 cover: https://www.kdchang.com/img/posts/reading-notes-high-income-skills-are-not-taught-in-school-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
-  - 每天都能做的「注意力鍊金術」，讓你心想事成
   - 閱讀心得
   - 閱讀學習
   - 閱讀筆記

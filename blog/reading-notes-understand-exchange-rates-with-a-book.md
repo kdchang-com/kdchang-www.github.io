@@ -6,8 +6,6 @@ description: 《一本書讀懂匯率》深入剖析了匯率的基本原理及�
 cover: https://www.kdchang.com/img/posts/reading-notes-understand-exchange-rates-with-a-book-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
-  - 每天都能做的「注意力鍊金術」，讓你心想事成
   - 閱讀心得
   - 閱讀學習
   - 閱讀筆記

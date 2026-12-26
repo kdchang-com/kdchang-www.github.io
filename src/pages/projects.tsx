@@ -234,6 +234,8 @@ function ProjectCard({
             src={project.image}
             alt={project.title}
             className={styles.cardThumbImg}
+            loading="lazy"
+            decoding="async"
           />
         ) : (
           <project.icon size={48} strokeWidth={1.5} aria-hidden />

@@ -3,7 +3,7 @@ title: 《童話故事裡的心理學：從榮格心理學解析格林童話（�
 date: 2023-08-10 11:33:41
 authors: kdchang
 description: 河合隼雄這部以榮格心理學解讀格林童話的著作，不只是重新認識童話的契機，更是一次潛意識的深度探索旅程。透過耳熟能詳的故事與角色象徵，他讓我們看見潛藏在靈魂深處的黑暗、矛盾與渴望。
-cover: https://www.kdchang.com/img/posts/reading-notes-fairy-tale-psychology-1.jpg
+cover: https://www.kdchang.com/img/posts/fairy-tale-psychology-1.jpg
 tags:
   - 閱讀心得
   - 童話故事裡的心理學
@@ -14,7 +14,7 @@ tags:
   - 閱讀心得學習筆記
 ---
 
-![](/img/posts/reading-notes-fairy-tale-psychology-1.jpg)
+![](/img/posts/fairy-tale-psychology-1.jpg)
 
 ```
 《童話故事裡的心理學：從榮格心理學解析格林童話（《童話心理學》新修版）》
@@ -30,7 +30,7 @@ tags:
 
 河合隼雄這部以榮格心理學解讀格林童話的著作，不只是重新認識童話的契機，更是一次潛意識的深度探索旅程。透過耳熟能詳的故事與角色象徵，他讓我們看見潛藏在靈魂深處的黑暗、矛盾與渴望。
 
-![](/img/posts/reading-notes-fairy-tale-psychology-2.jpg)
+![](/img/posts/fairy-tale-psychology-2.jpg)
 
 # 重點摘要
 

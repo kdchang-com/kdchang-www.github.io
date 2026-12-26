@@ -2,6 +2,7 @@
 title: LangChain：LLM 大型語言模型開源框架 Framework 入門教學
 date: 2024-05-23 11:33:41
 authors: kdchang
+description: LangChain 入門教學：認識這個專為大型語言模型（LLM）設計的開源框架，包含基本概念、安裝方式、基本使用，以及檢索增強生成（RAG）與上下文管理等進階功能。
 cover: https://www.kdchang.com/img/posts/i-am-scrum-master.png
 tags: 
     - 生成式 AI

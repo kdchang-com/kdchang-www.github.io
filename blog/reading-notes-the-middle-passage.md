@@ -6,7 +6,6 @@ description: 《中年之路》由詹姆斯・霍利斯撰寫，是一本以榮�
 cover: https://www.kdchang.com/img/posts/reading-notes-the-middle-passage-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
   - 中年之路：穿越幽暗，迎向完整的內在鍊金之旅
   - 閱讀心得
   - 閱讀學習

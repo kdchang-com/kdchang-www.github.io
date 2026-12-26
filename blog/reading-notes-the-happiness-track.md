@@ -6,7 +6,6 @@ description: 我們從小就被灌輸「成功後才能快樂」的觀念，但�
 cover: https://www.kdchang.com/img/posts/reading-notes-the-happiness-track-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
   - 你快樂，所以你成功
   - 閱讀心得
   - 閱讀學習

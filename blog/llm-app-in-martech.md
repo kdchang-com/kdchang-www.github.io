@@ -2,6 +2,7 @@
 title: 關於 LLMs 大型語言模型技術商業應用的 10 個關鍵字
 date: 2024-05-22 11:33:41
 authors: kdchang
+description: 大型語言模型（LLM）在 MarTech 行銷科技的 10 個應用：內容生成、個人化推薦、客戶服務、市場分析、A/B 測試、語音影音、資料報告、SEO、自動摘要與語義搜尋。
 cover: https://www.kdchang.com/img/posts/i-am-scrum-master.png
 tags: 
     - 生成式 AI

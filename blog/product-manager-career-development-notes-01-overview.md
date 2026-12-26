@@ -2,6 +2,7 @@
 title: 產品經理（Product Manager, PM）職涯發展學習筆記 - [1] 總覽
 date: 2024-05-27 11:33:41
 authors: kdchang
+description: 產品經理（PM）職涯發展學習筆記總覽：說明 PM 的角色定位、新人入職 90 天的重點，以及使用者洞察、資料決策、產品設計、文件撰寫與專案管理等技能樹。
 tags: 
     - product
     - Product Manager

@@ -3,18 +3,16 @@ title: 《我只想好好上班！：新鮮人求職、就職、升職、離職�
 date: 2020-04-01 11:33:41
 authors: kdchang
 description: 《我只想好好上班！》是一本為即將進入或剛踏入職場的新鮮人量身打造的職場生存指南。作者雅莉珊卓・賴維特以 20 年的顧問經驗與真實案例，揭示職場潛規則與溝通眉角，讓讀者能夠在第一份工作中建立職涯自信，避免無謂碰撞與迷惘。
-cover: https://www.kdchang.com/img/posts/reading-notes-i-just-want-to-work-well-a-guidebook-1.jpg
+cover: https://www.kdchang.com/img/posts/i-just-want-to-work-well-a-guidebook-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
-  - 每天都能做的「注意力鍊金術」，讓你心想事成
   - 閱讀心得
   - 閱讀學習
   - 閱讀筆記
   - 閱讀心得學習筆記
 ---
 
-![](/img/posts/reading-notes-i-just-want-to-work-well-a-guidebook-1.jpg)
+![](/img/posts/i-just-want-to-work-well-a-guidebook-1.jpg)
 
 ```
 《我只想好好上班！：新鮮人求職、就職、升職、離職的應對解答之書》
@@ -35,7 +33,7 @@ tags:
 
 《我只想好好上班！》是一本為即將進入或剛踏入職場的新鮮人量身打造的職場生存指南。作者雅莉珊卓・賴維特以 20 年的顧問經驗與真實案例，揭示職場潛規則與溝通眉角，讓讀者能夠在第一份工作中建立職涯自信，避免無謂碰撞與迷惘。
 
-![](/img/posts/reading-notes-manifei-just-want-to-work-well-a-guidebooksting-2.jpg)
+![](/img/posts/i-just-want-to-work-well-a-guidebook-2.jpg)
 
 # 重點摘要
 

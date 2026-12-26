@@ -2,6 +2,7 @@
 title: 產品經理（Product Manager, PM）課程學習參考清單
 date: 2024-06-03 11:33:41
 authors: kdchang
+description: 產品經理（PM）線上課程學習清單，整理 PressPlay、Hahow 等平台上關於產品思維、產品數據分析與產品經理職涯發展的中文課程。
 tags: 
     - 產品專案管理專案全書
     - 產案管理

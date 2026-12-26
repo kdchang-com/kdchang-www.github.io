@@ -6,8 +6,6 @@ description: 《愛的藝術》是心理學大師佛洛姆於 1956 年出版的�
 cover: https://www.kdchang.com/img/posts/reading-notes-the-art-of-loving-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
-  - 每天都能做的「注意力鍊金術」，讓你心想事成
   - 閱讀心得
   - 閱讀學習
   - 閱讀筆記

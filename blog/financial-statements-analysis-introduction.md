@@ -3,6 +3,7 @@ title: 財報分析入門筆記
 date: 2017-06-30 22:00:00
 header-img: "cover.webp"
 authors: kdchang
+description: 財報分析入門筆記：認識損益表、資產負債表、股東權益變動表與現金流量表，並從獲利性、安全性、價值與成長性四個面向，學會看懂一家公司的財務與營運狀況。
 cover: https://www.kdchang.com/img/posts/income.png
 tags:
     - financial

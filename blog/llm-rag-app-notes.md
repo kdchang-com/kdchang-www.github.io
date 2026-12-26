@@ -2,6 +2,7 @@
 title: 擷取擴增產生（Retrieval-Augmented Generation, RAG）入門教學
 date: 2024-05-23 11:33:41
 authors: kdchang
+description: 什麼是 RAG（Retrieval-Augmented Generation，檢索增強生成）？說明檢索與生成兩階段的工作原理、RAG 的優點與挑戰，以及問答系統、對話系統和內容生成等應用。
 cover: https://www.kdchang.com/img/posts/i-am-scrum-master.png
 tags: 
     - 生成式 AI

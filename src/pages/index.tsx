@@ -2,7 +2,9 @@ import type { ReactNode } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
+import Head from "@docusaurus/Head";
 import Layout from "@theme/Layout";
+import { person, website } from "@site/seo/siteSchema";
 import Heading from "@theme/Heading";
 import {
   Bookmark,
@@ -217,6 +219,8 @@ function FeaturedProductsSection() {
                   src={p.image}
                   alt={p.title}
                   className={styles.productImage}
+                  loading="lazy"
+                  decoding="async"
                 />
               ) : (
                 <div className={styles.productImagePlaceholder}>
@@ -339,9 +343,19 @@ function NewsletterSection() {
    Page
 ────────────────────────────────────────────────────── */
 export default function Home(): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
+  const title = "KD Chang 張凱迪｜閱讀筆記、產品開發與職涯成長";
   return (
-    <Layout title={`${siteConfig.title}`} description={`${siteConfig.tagline}`}>
+    <Layout description="KD Chang 張凱迪的個人網站。軟體工程師、產品經理與獨立開發者，分享 150 多篇好書閱讀筆記、產品管理與職涯發展心得、生成式 AI 學習整理，以及親手打造的產品與遊戲。">
+      <Head>
+        <title>{title}</title>
+        <meta property="og:title" content={title} />
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [website, person],
+          })}
+        </script>
+      </Head>
       <HomepageHeader />
       <StatsStrip />
       <main>

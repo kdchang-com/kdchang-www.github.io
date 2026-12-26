@@ -2,6 +2,7 @@
 title: 給工程師的 Sketch Prototyping 簡易入門教學 
 date: 2016-06-04 12:26:00
 authors: kdchang
+description: 寫給工程師的 Sketch Prototyping 入門教學：介紹 Sketch 的優點與基本操作，從 Wireframe、Mockup 到用 Flinto 製作 Prototype，並整理常用外掛與延伸閱讀。
 cover: https://www.kdchang.com/img/posts/sketchapp.png
 tags:
     - SketchPrototyping

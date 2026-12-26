@@ -8,6 +8,9 @@ const supportButton = (className: string) =>
   `<a class="${className}" href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">${COFFEE_ICON}<span>贊助我喝杯咖啡</span></a>`;
 import * as fs from "fs";
 import * as path from "path";
+import { parseFrontMatter } from "./seo/frontMatter";
+import remarkSeo from "./seo/remarkSeo";
+import llmsTxtPlugin from "./seo/llmsTxt";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 // Function to read blog post date from frontmatter
@@ -59,7 +62,17 @@ const config: Config = {
   title: "KD Chang 張凱迪",
   tagline:
     "用 Builder 思維打造人們喜愛的產品、內容和社群。幫助更多人解決職場和人生難題，成為更好的自己",
-  favicon: "/img/favicon.ico",
+  headTags: [
+    {
+      tagName: "link",
+      attributes: {
+        rel: "icon",
+        href: "/favicon.ico",
+        sizes: "48x48",
+        type: "image/x-icon",
+      },
+    },
+  ],
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -75,8 +88,8 @@ const config: Config = {
   deploymentBranch: "gh-pages",
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "kdchang-life", // Usually your GitHub org/user name.
-  projectName: "kdchang-life.github.io", // repo
+  organizationName: "kdchang-com", // Usually your GitHub org/user name.
+  projectName: "kdchang-www.github.io", // repo
 
   onBrokenLinks: "throw",
 
@@ -86,8 +99,10 @@ const config: Config = {
   i18n: {
     defaultLocale: "zh-Hant",
     locales: ["zh-Hant"],
+    localeConfigs: { "zh-Hant": { htmlLang: "zh-TW" } },
   },
   markdown: {
+    parseFrontMatter,
     hooks: {
       onBrokenMarkdownImages: () => {
         return;
@@ -108,7 +123,30 @@ const config: Config = {
           // Remove this to remove the "edit this page" links.
           editUrl: undefined,
         },
+        sitemap: {
+          lastmod: "date",
+          changefreq: null,
+          priority: null,
+          ignorePatterns: ["/search", "/blog/page/**", "/blog/tags/**/page/**"],
+          // Use each post's own date: git dates only reflect bulk imports.
+          createSitemapItems: async ({ defaultCreateSitemapItems, ...rest }) => {
+            const items = await defaultCreateSitemapItems(rest);
+            return items.map((item) => {
+              const slug = item.url.match(/\/blog\/([^/]+)$/)?.[1];
+              const date = slug && getBlogPostDate(slug);
+              return { ...item, lastmod: date ? date.slice(0, 10) : null };
+            });
+          },
+        },
         blog: {
+          blogTitle: "閱讀筆記、產品管理與職涯成長文章",
+          blogDescription:
+            "KD Chang 張凱迪的文章列表：職場、心理勵志、商業與理財好書的閱讀心得筆記，以及產品經理、專案管理、敏捷開發與生成式 AI 的學習整理。",
+          // Preview up to the first section heading that follows real prose,
+          // so list pages don't repeat whole articles.
+          truncateMarker:
+            /<!--\s*truncate\s*-->|\n(?=#{1,6} )(?<=\n[^#\s`!>a-z-][^\n]{39,}\n[\s\S]*)/,
+          beforeDefaultRemarkPlugins: [remarkSeo],
           showReadingTime: true,
           blogSidebarCount: "ALL",
           postsPerPage: 10,
@@ -136,6 +174,7 @@ const config: Config = {
     ],
   ],
   plugins: [
+    llmsTxtPlugin,
     [
       "@easyops-cn/docusaurus-search-local",
       {

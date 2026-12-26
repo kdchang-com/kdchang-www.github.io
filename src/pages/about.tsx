@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
+import Head from "@docusaurus/Head";
 import Layout from "@theme/Layout";
+import { SITE_URL, person } from "@site/seo/siteSchema";
 import {
   Bot,
   Briefcase,
@@ -152,9 +154,20 @@ const socialLinks = [
 export default function About(): ReactNode {
   return (
     <Layout
-      title="關於本站 | KD Chang 張凱迪"
+      title="關於本站：軟體工程師、產品經理、工程主管"
       description="KD Chang 張凱迪，軟體工程師、PM 產品經理、工程主管。CoderBridge 創辦人、TechBridge Weekly 創辦人、《從零開始學 ReactJS》作者。"
     >
+      <Head>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ProfilePage",
+            url: `${SITE_URL}/about`,
+            inLanguage: "zh-TW",
+            mainEntity: person,
+          })}
+        </script>
+      </Head>
       {/* ── Hero / Profile Banner ── */}
       <div className={styles.aboutHero}>
         <div className={styles.heroBg} />

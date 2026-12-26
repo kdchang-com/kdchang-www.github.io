@@ -2,6 +2,7 @@
 title: 常見專案經理（Project Manager）、產品經理（Product Manager, PM）和敏捷開發（Agile）相關證照
 date: 2024-07-26 11:33:41
 authors: kdchang
+description: 常見的專案經理、產品經理與敏捷開發相關證照清單，包含 PMP、NPDP、Google Project Manager、CSM、CSPO、PMI-ACP 與 PMI-PBA。
 tags: 
     - 產品專案管理專案全書
     - 產案管理

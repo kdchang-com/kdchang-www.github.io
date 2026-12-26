@@ -2,6 +2,7 @@
 title: 產品開發現場：當一個 Scrum Master 是一個怎樣的體驗？
 date: 2019-01-04 11:33:41
 authors: kdchang
+description: 當一個 Scrum Master 是怎樣的體驗？從產品開發現場出發，說明 Scrum 的角色、活動與專有名詞，並分享實際帶領團隊執行 Scrum 的經驗。
 cover: https://www.kdchang.com/img/posts/i-am-scrum-master.png
 tags: 
     - scrum

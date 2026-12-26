@@ -16,7 +16,7 @@
 .heroBg {
   position: absolute;
   inset: 0;
-  background-image: url("/img/about-bg.jpg");
+  background-image: url("/img/about-bg.webp");
   background-size: cover;
   background-position: center 30%;
   filter: brightness(0.45);

@@ -6,8 +6,6 @@ description: 在戀愛的初期，我們常常因為太過渴望被愛，而忽�
 cover: https://www.kdchang.com/img/posts/reading-notes-your-love-needs-a-reality-check-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
-  - 每天都能做的「注意力鍊金術」，讓你心想事成
   - 閱讀心得
   - 閱讀學習
   - 閱讀筆記

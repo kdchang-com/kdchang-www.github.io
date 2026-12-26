@@ -6,7 +6,6 @@ description: 在一個推崇「英雄出少年」的文化中，我們常常為�
 cover: https://www.kdchang.com/img/posts/reading-notes-late-bloomers-1.jpg
 tags:
   - 閱讀心得
-  - 顯化效應
   - 大器可以晚成
   - 閱讀心得
   - 閱讀學習
