@@ -4,6 +4,7 @@ import {
   useBlogPost,
   useBlogPostStructuredData,
 } from "@docusaurus/plugin-content-blog/client";
+import { useIsEnglish } from "@site/src/i18n";
 import { PERSON_ID, SITE_URL, person } from "@site/seo/siteSchema";
 
 type Book = {
@@ -17,6 +18,8 @@ export default function BlogPostStructuredData(): ReactNode {
   const { "@context": context, ...post } =
     useBlogPostStructuredData() as Record<string, any>;
   const { frontMatter } = useBlogPost();
+  // /en/blog repeats the Chinese page, which carries the structured data.
+  const isEnglish = useIsEnglish();
   const book = (frontMatter as { book?: Book }).book;
 
   const graph = [
@@ -50,6 +53,8 @@ export default function BlogPostStructuredData(): ReactNode {
       ],
     },
   ];
+
+  if (isEnglish) return null;
 
   return (
     <Head>

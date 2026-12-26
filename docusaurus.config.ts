@@ -5,12 +5,17 @@ import type * as Preset from "@docusaurus/preset-classic";
 const SUPPORT_URL = "https://portaly.cc/kdchang.labs/support";
 const COFFEE_ICON = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg>';
 const supportButton = (className: string) =>
-  `<a class="${className}" href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">${COFFEE_ICON}<span>贊助我喝杯咖啡</span></a>`;
+  `<a class="${className}" href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">${COFFEE_ICON}<span>${L("贊助我喝杯咖啡", "Buy me a coffee")}</span></a>`;
 import * as fs from "fs";
 import * as path from "path";
 import { parseFrontMatter } from "./seo/frontMatter";
 import remarkSeo from "./seo/remarkSeo";
 import llmsTxtPlugin from "./seo/llmsTxt";
+import pruneStaticPlugin from "./seo/pruneStatic";
+
+// Docusaurus loads this file once per locale it builds.
+const isEnglish = process.env.DOCUSAURUS_CURRENT_LOCALE === "en";
+const L = (zh: string, en: string) => (isEnglish ? en : zh);
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 // Function to read blog post date from frontmatter
@@ -59,9 +64,11 @@ function formatJekyllDate(dateString: string): string | null {
 }
 
 const config: Config = {
-  title: "KD Chang 張凱迪",
-  tagline:
+  title: L("KD Chang 張凱迪", "KD Chang"),
+  tagline: L(
     "用 Builder 思維打造人們喜愛的產品、內容和社群。幫助更多人解決職場和人生難題，成為更好的自己",
+    "Building products, content and communities people love, and helping more people work through career and life challenges",
+  ),
   headTags: [
     {
       tagName: "link",
@@ -98,8 +105,11 @@ const config: Config = {
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: "zh-Hant",
-    locales: ["zh-Hant"],
-    localeConfigs: { "zh-Hant": { htmlLang: "zh-TW" } },
+    locales: ["zh-Hant", "en"],
+    localeConfigs: {
+      "zh-Hant": { label: "繁體中文", htmlLang: "zh-TW" },
+      en: { label: "English", htmlLang: "en" },
+    },
   },
   markdown: {
     parseFrontMatter,
@@ -116,7 +126,8 @@ const config: Config = {
         googleTagManager: {
           containerId: "GTM-K6D3LZ65", // GTM
         },
-        docs: {
+        // Docs are Chinese only.
+        docs: isEnglish ? false : {
           sidebarPath: "./sidebars.ts",
           routeBasePath: "/resources",
           // Please change this to your repo.
@@ -127,7 +138,13 @@ const config: Config = {
           lastmod: "date",
           changefreq: null,
           priority: null,
-          ignorePatterns: ["/search", "/blog/page/**", "/blog/tags/**/page/**"],
+          ignorePatterns: [
+            "/search",
+            "/en/search",
+            // Untranslated: canonical is the Chinese page (see src/i18n.ts).
+            "/en/blog",
+            "/en/blog/**",
+            "/blog/page/**", "/blog/tags/**/page/**"],
           // Use each post's own date: git dates only reflect bulk imports.
           createSitemapItems: async ({ defaultCreateSitemapItems, ...rest }) => {
             const items = await defaultCreateSitemapItems(rest);
@@ -139,16 +156,19 @@ const config: Config = {
           },
         },
         blog: {
-          blogTitle: "閱讀筆記、產品管理與職涯成長文章",
-          blogDescription:
+          blogTitle: L("閱讀筆記、產品管理與職涯成長文章", "Reading Notes, Product Management and Career Growth"),
+          blogDescription: L(
             "KD Chang 張凱迪的文章列表：職場、心理勵志、商業與理財好書的閱讀心得筆記，以及產品經理、專案管理、敏捷開發與生成式 AI 的學習整理。",
+            "Notes on books about careers, psychology, business and money, plus writing on product management, project management, agile and generative AI.",
+          ),
           // Preview up to the first section heading that follows real prose,
           // so list pages don't repeat whole articles.
           truncateMarker:
             /<!--\s*truncate\s*-->|\n(?=#{1,6} )(?<=\n[^#\s`!>a-z-][^\n]{39,}\n[\s\S]*)/,
           beforeDefaultRemarkPlugins: [remarkSeo],
           showReadingTime: true,
-          blogSidebarCount: "ALL",
+          blogSidebarCount: 10,
+          blogSidebarTitle: L("最新文章", "Latest posts"),
           postsPerPage: 10,
           blogPostComponent: "@theme/BlogPostPage",
           blogListComponent: "@theme/BlogListPage",
@@ -156,7 +176,7 @@ const config: Config = {
           blogTagsPostsComponent: "@theme/BlogTagsPostsPage",
 
           feedOptions: {
-            type: ["rss", "atom"],
+            type: isEnglish ? null : ["rss", "atom"],
             xslt: true,
           },
           // Please change this to your repo.
@@ -167,6 +187,15 @@ const config: Config = {
           onInlineAuthors: "warn",
           onUntruncatedBlogPosts: "warn",
         },
+        pages: {
+          exclude: [
+            "**/_*.{js,jsx,ts,tsx,md,mdx}",
+            "**/_*/**",
+            "**/*.test.{js,jsx,ts,tsx}",
+            "**/__tests__/**",
+            ...(isEnglish ? ["bookstore.md", "privacy.mdx"] : []),
+          ],
+        },
         theme: {
           customCss: "./src/css/custom.css",
         },
@@ -174,7 +203,7 @@ const config: Config = {
     ],
   ],
   plugins: [
-    llmsTxtPlugin,
+    isEnglish ? pruneStaticPlugin : llmsTxtPlugin,
     [
       "@easyops-cn/docusaurus-search-local",
       {
@@ -187,12 +216,17 @@ const config: Config = {
         // docs route base path
         docsRouteBasePath: "/resources",
         blogRouteBasePath: "/blog",
+        indexDocs: !isEnglish,
+        indexPages: isEnglish,
       },
     ],
     [
       "@docusaurus/plugin-client-redirects",
       {
         createRedirects(existingPath) {
+          // The old URLs only ever existed for the Chinese site.
+          if (isEnglish) return undefined;
+
           const redirects = [];
 
           if (existingPath.includes("/blog/")) {
@@ -253,9 +287,9 @@ const config: Config = {
       //   src: "img/logo.png",
       // },
       items: [
-        { to: "blog", label: "最新文章", position: "left" },
-        { to: "/projects", label: "產品專案", position: "left" },
-        { to: "/about", label: "關於本站", position: "left" },
+        { to: "blog", label: L("最新文章", "Blog"), position: "left" },
+        { to: "/projects", label: L("產品專案", "Projects"), position: "left" },
+        { to: "/about", label: L("關於本站", "About"), position: "left" },
         {
           type: "html",
           position: "right",
@@ -281,13 +315,10 @@ const config: Config = {
           title: "Docs",
           items: [
             {
-              label: "產品專案",
+              label: L("產品專案", "Projects"),
               to: "/projects",
             },
-            {
-              label: "熱門文章",
-              to: "/blog/",
-            },
+            { label: L("熱門文章", "Blog"), to: "/blog/" },
           ],
         },
         {
@@ -310,6 +341,7 @@ const config: Config = {
         {
           title: "More",
           items: [
+            { label: L("所有文章", "All posts"), to: "/blog/archive" },
             {
               label: "Contact Us",
               to: "mailto:kdchang.com@gmail.com",
@@ -320,7 +352,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} KD Chang 張凱迪. Built with <svg class="footer-heart" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="love"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg> by <a href="https://www.kdchang.com">KD Chang</a> in Taiwan.`,
+      copyright: `Copyright © ${new Date().getFullYear()} ${L("KD Chang 張凱迪", "KD Chang")}. Built with <svg class="footer-heart" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="love"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg> by <a href="https://www.kdchang.com">KD Chang</a> in Taiwan.`,
     },
     prism: {
       theme: prismThemes.github,

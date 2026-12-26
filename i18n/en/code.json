@@ -1,0 +1,338 @@
+{
+  "獨立開發的產品": {
+    "message": "Products built independently"
+  },
+  "文章分享": {
+    "message": "Articles"
+  },
+  "追蹤者": {
+    "message": "Followers"
+  },
+  "LifePicks 人生推書店": {
+    "message": "LifePicks Bookstore"
+  },
+  "專為在人生路上感到徬徨、迷惘或卡關的你打造的虛擬獨立書店。無論你正探索自我、追求成長，這裡都有一本書在等著你。": {
+    "message": "A virtual independent bookstore for anyone feeling lost or stuck in life. Whether you are exploring who you are or looking to grow, there is a book here waiting for you."
+  },
+  "選書電商": {
+    "message": "Curated books"
+  },
+  "閱讀": {
+    "message": "Reading"
+  },
+  "CareerTags 職涯書籤": {
+    "message": "CareerTags"
+  },
+  "瀏覽器擴充功能，幫助使用者一鍵收藏跨平台職缺和學習資源，系統化管理求職進度及職涯成長。": {
+    "message": "A browser extension that saves job postings and learning resources from different platforms in one click, so you can keep your job search and career growth organized."
+  },
+  "Chrome 擴充": {
+    "message": "Chrome extension"
+  },
+  "職涯發展": {
+    "message": "Career"
+  },
+  "ExploreStamp 探索印記": {
+    "message": "ExploreStamp"
+  },
+  "隨身的虛擬集章手冊。到博物館、古蹟、老車站、市集與夜市現場打卡，收集印章、記錄照片，並把旅程做成明信片分享。": {
+    "message": "A stamp-collecting book in your pocket. Check in at museums, historic sites, old train stations, markets and night markets, collect stamps, keep photos, and turn your trip into postcards to share."
+  },
+  "旅遊 App": {
+    "message": "Travel app"
+  },
+  "集章打卡": {
+    "message": "Stamp collecting"
+  },
+  "閱讀筆記": {
+    "message": "Reading notes"
+  },
+  "原子習慣：細微改變帶來巨大成就": {
+    "message": "Atomic Habits: tiny changes, remarkable results"
+  },
+  "每天進步 1%，一年後你將進步 37 倍。透過建立系統而非依賴目標，打造持久的好習慣。": {
+    "message": "Get 1% better every day and you will be 37 times better in a year. Build lasting habits by relying on systems, not goals."
+  },
+  "打造 LLM App 必懂的 10 個關鍵詞": {
+    "message": "10 keywords for building LLM apps"
+  },
+  "從 RAG、Fine-tuning 到 Agent 架構，一次掌握構建大語言模型應用不可不知的核心概念。": {
+    "message": "From RAG and fine-tuning to agent architecture: the core concepts behind apps built on large language models."
+  },
+  "PM 產品專案經理職涯發展全攻略": {
+    "message": "A career guide for product and project managers"
+  },
+  "從工程師到 PM 的轉型路徑、必備核心技能、職涯規劃思路，以及如何在職場中持續成長。": {
+    "message": "Moving from engineer to PM, the core skills you need, how to plan your career, and how to keep growing at work."
+  },
+  "知識管理": {
+    "message": "Knowledge management"
+  },
+  "打造第二大腦：建構個人知識管理系統": {
+    "message": "Building a Second Brain: a personal knowledge system"
+  },
+  "如何把散落各處的想法、筆記與靈感，系統化整理成可隨時取用、持續累積的知識資產。": {
+    "message": "How to turn scattered ideas, notes and inspiration into knowledge you can reuse and keep building on."
+  },
+  "閱讀筆記 / 人生反思": {
+    "message": "Reading notes / Reflections"
+  },
+  "精選職場、心理勵志、商業管理等好書重點摘要與深度解析，幫助你發現人生意義": {
+    "message": "Key points and analysis from good books on careers, psychology and business, to help you find meaning in life"
+  },
+  "職涯發展 / 個人成長": {
+    "message": "Career / Personal growth"
+  },
+  "從職場新鮮人到資深工作者的成長學習軌跡，探討技能提升、領導力與職場軟實力": {
+    "message": "Lessons from new graduate to experienced professional: building skills, leadership and soft skills at work"
+  },
+  "電影心得 / 旅行遊記": {
+    "message": "Films / Travel"
+  },
+  "透過電影鏡頭觀察人性，從旅行見聞分享不同文化視角下的人生智慧與成長體悟": {
+    "message": "Observing people through film, and sharing what travel teaches about life in different cultures"
+  },
+  "閱讀學習精選心得": {
+    "message": "Selected reading notes"
+  },
+  "透過一本好書和好課的核心觀點，分享閱讀學習心得與知識": {
+    "message": "Key ideas and takeaways from good books and courses"
+  },
+  "職涯與人生成長反思": {
+    "message": "Reflections on career and life"
+  },
+  "分享個人成長、工程思維、領導管理心得與職涯發展建議": {
+    "message": "Personal growth, engineering thinking, leadership and career advice"
+  },
+  "產品開發與科技洞察": {
+    "message": "Product and tech insights"
+  },
+  "產品開發、AI Agent、AI Coding 最新應用與實作分享": {
+    "message": "Product development, AI agents and AI coding, with hands-on examples"
+  },
+  "瀏覽最新文章": {
+    "message": "Read the latest posts"
+  },
+  "探索產品專案": {
+    "message": "Explore projects"
+  },
+  "我打造的產品": {
+    "message": "Products I've built"
+  },
+  "用 Builder 思維，從零到一打造人們真正需要的產品與服務": {
+    "message": "Products and services people really need, built from zero to one with a builder's mindset"
+  },
+  "查看所有產品專案": {
+    "message": "See all projects"
+  },
+  "前往網站": {
+    "message": "Visit site"
+  },
+  "內容主題": {
+    "message": "Topics"
+  },
+  "透過閱讀、旅行和電影，一起解答職場與人生中的各種難題，成為更好的自己": {
+    "message": "Working through career and life challenges with books, travel and film"
+  },
+  "精選文章": {
+    "message": "Featured posts"
+  },
+  "深度閱讀學習思考、職涯觀點、人生反思與產品開發心得，持續累積總結經驗與成長智慧": {
+    "message": "Notes on reading, careers, life and product development"
+  },
+  "瀏覽所有文章": {
+    "message": "Browse all posts"
+  },
+  "閱讀全文": {
+    "message": "Read more"
+  },
+  "訂閱 KD Chang 的電子報": {
+    "message": "Subscribe to KD Chang's newsletter"
+  },
+  "加入超過 1,000 位讀者的個人成長學習社群：每週一封信成為更好的自己": {
+    "message": "Join more than 1,000 readers: one letter a week on becoming a better version of yourself"
+  },
+  "KD Chang 張凱迪｜閱讀筆記、產品開發與職涯成長": {
+    "message": "KD Chang | Reading Notes, Product Building and Career Growth"
+  },
+  "KD Chang 張凱迪的個人網站。軟體工程師、產品經理與獨立開發者，分享 150 多篇好書閱讀筆記、產品管理與職涯發展心得、生成式 AI 學習整理，以及親手打造的產品與遊戲。": {
+    "message": "Personal website of KD Chang, a software engineer, product manager and indie developer in Taiwan. Reading notes on more than 150 books, writing on product management, careers and generative AI, plus self-made products and games."
+  },
+  "人生推書店是一間專為在人生路上感到徬徨、迷惘或卡關的你打造的虛擬獨立書店。無論你正在探索自我、發展事業、經營感情、追求成長、維護健康，或是夢想著財富自由，這裡都有一本書在等著你。": {
+    "message": "LifePicks is a virtual independent bookstore for anyone feeling lost or stuck in life. Whether you are exploring who you are, building a career, working on a relationship, looking to grow, staying healthy or dreaming of financial freedom, there is a book here waiting for you."
+  },
+  "CareerTags 是一個瀏覽器擴充功能，幫助使用者一鍵收藏跨平台職缺和學習資源，系統化管理你的求職進度及職涯成長。": {
+    "message": "CareerTags is a browser extension that saves job postings and learning resources from different platforms in one click, so you can keep your job search and career growth organized."
+  },
+  "ExploreStamp 是一本隨身的虛擬集章手冊。到博物館、古蹟、老車站、市集、夜市與觀景台現場打卡，收集印章、記錄照片，並把旅程做成明信片分享。": {
+    "message": "ExploreStamp is a stamp-collecting book in your pocket. Check in at museums, historic sites, old train stations, markets, night markets and viewpoints, collect stamps, keep photos, and turn your trip into postcards to share."
+  },
+  "AI 自學補給站": {
+    "message": "AI Learning Station"
+  },
+  "AI Learning Station 是一個最溫馨有趣的 AI 自學社群平台。從基礎觀念、工具挑選、 提示詞模板到工作流自動化再到 Vibe Coding。照著學習地圖走，一步一步把 AI 變成你的日常工具。": {
+    "message": "A friendly community for teaching yourself AI, covering the basics, choosing tools, prompt templates, workflow automation and vibe coding. Follow the learning map and make AI an everyday tool, one step at a time."
+  },
+  "CoderBridge：技術內容分享平台": {
+    "message": "CoderBridge: a platform for tech content"
+  },
+  "為開發者而生的技術內容創作分享與職涯發展平台。連結全世界高品質的技術內容、優秀的開發者和工作機會，協助開發者建立技能、人際連結和打造技術職涯。": {
+    "message": "A platform for developers to publish technical content and grow their careers. It connects quality technical writing, talented developers and job opportunities around the world."
+  },
+  "TechBridge Weekly 技術週刊": {
+    "message": "TechBridge Weekly"
+  },
+  "每週精選科技、創業與開發者相關新知，曾累積數千名訂閱讀者，開啟許多工程師的技術視野。": {
+    "message": "A weekly selection of news on technology, startups and development. It reached several thousand subscribers and broadened the horizons of many engineers."
+  },
+  "HappyPrompt 是一款瀏覽器擴充功能，提供 Prompt 提示詞管理工具與 AI 知識庫，讓你輕鬆儲存、整理和重複使用常用提示詞，大幅提升使用 AI 工具的效率。": {
+    "message": "HappyPrompt is a browser extension with a prompt manager and an AI knowledge base. Save, organize and reuse your favorite prompts to get more out of AI tools."
+  },
+  "手搖飲物語 Tea Bar Story": {
+    "message": "Tea Bar Story"
+  },
+  "研發配方、招募店員、跟上每週的流行趨勢。五個店面各有一個挑戰週要達標，把一台夜市攤車做成全球排隊的手搖飲品牌。": {
+    "message": "Develop recipes, hire staff and keep up with each week's trends. Each of the five shops has a challenge week to beat as you grow a night market cart into a bubble tea brand with lines around the world."
+  },
+  "車庫獨角獸物語 Garage to Unicorn": {
+    "message": "Garage to Unicorn"
+  },
+  "從爸媽家的車庫起步，開發產品、組建團隊、說服投資人，在現金燒光之前把公司做到估值 10 億美元。": {
+    "message": "Start in your parents' garage, build a product, assemble a team, win over investors, and reach a US$1 billion valuation before the cash runs out."
+  },
+  "市政廳物語 90 Days to City Hall": {
+    "message": "90 Days to City Hall"
+  },
+  "安排行程、組建競選團隊、決定競選路線，撐過突發事件，在開票夜拿下新港市。當選後解鎖四年任期的治理模式，還能挑戰連任。": {
+    "message": "Plan your schedule, build a campaign team, choose your strategy, survive surprises, and win New Harbor City on election night. Winning unlocks a four-year term in office, and a run for re-election."
+  },
+  "王牌球探物語 Next Baseball Ace": {
+    "message": "Next Baseball Ace"
+  },
+  "擔任職棒球團的新球探，跑遍全島球場看比賽、做測試、做家訪，撐過三次球探會議，在選秀會挑出下一位王牌。看得準不準，三年後才知道。": {
+    "message": "As a new scout for a pro baseball team, travel the island watching games, running tests and visiting families. Get through three scouting meetings and pick the next ace in the draft. You will find out three years later whether you were right."
+  },
+  "上線中": {
+    "message": "Live"
+  },
+  "開發中": {
+    "message": "In development"
+  },
+  "已封存": {
+    "message": "Archived"
+  },
+  "產品專案": {
+    "message": "Projects"
+  },
+  "由 KD Chang 張凱迪所打造的產品、工具與遊戲作品集，涵蓋網站、手機 App、瀏覽器外掛、開源工具與遊戲。": {
+    "message": "Products, tools and games built by KD Chang, including websites, mobile apps, browser extensions and open source tools."
+  },
+  "用 Builder 思維持續打造人們喜愛的產品、工具與體驗。這裡收錄從零到一的產品開發嘗試、開源工具與各種有趣的 Side Projects": {
+    "message": "Products, tools and experiences people love, built with a builder's mindset. Here are my zero-to-one product experiments, open source tools and fun side projects."
+  },
+  "產品": {
+    "message": "Products"
+  },
+  "遊戲": {
+    "message": "Games"
+  },
+  "工具": {
+    "message": "Tools"
+  },
+  "產品 Products": {
+    "message": "Products"
+  },
+  "從零到一打造、面向真實使用者的完整產品、內容與社群服務": {
+    "message": "Complete products, content and communities for real users, built from zero to one"
+  },
+  "遊戲 Games": {
+    "message": "Games"
+  },
+  "出於有趣好玩而打造的互動遊戲體驗": {
+    "message": "Interactive games made just for fun"
+  },
+  "工具 Tools": {
+    "message": "Tools"
+  },
+  "解決特定問題的工具、模板與自動化程式碼": {
+    "message": "Tools, templates and automation that solve specific problems"
+  },
+  "Section Manager (Engineering Manager) — 車聯網架構組工程主管": {
+    "message": "Section Manager (Engineering Manager), Connected Vehicle Architecture"
+  },
+  "FOXTRON 鴻華先進": {
+    "message": "FOXTRON"
+  },
+  "Senior Software Engineer — 資深軟體工程師": {
+    "message": "Senior Software Engineer"
+  },
+  "鴻海科技集團 Foxconn - 鴻華先進": {
+    "message": "Foxconn (Hon Hai Technology Group) - FOXTRON"
+  },
+  "Technical Project Manager — 技術專案經理 (TPM)": {
+    "message": "Technical Project Manager (TPM)"
+  },
+  "104.com.tw 一零四資訊科技": {
+    "message": "104 Corporation (104.com.tw)"
+  },
+  "MOXIATEK 墨俠科技": {
+    "message": "MOXIATEK"
+  },
+  "Appier 沛星互動科技": {
+    "message": "Appier"
+  },
+  "Software Engineer — 軟體工程師": {
+    "message": "Software Engineer"
+  },
+  "Delta Electronics 台達電": {
+    "message": "Delta Electronics"
+  },
+  "Intern Software Engineer — 實習工程師": {
+    "message": "Software Engineer Intern"
+  },
+  "Mozilla Firefox 美商謀智": {
+    "message": "Mozilla Firefox"
+  },
+  "國立臺灣大學": {
+    "message": "National Taiwan University"
+  },
+  "資訊管理學系研究所 碩士": {
+    "message": "Master's degree, Information Management"
+  },
+  "經濟學系 學士 | 創意創業學程": {
+    "message": "Bachelor's degree, Economics | Creativity and Entrepreneurship Program"
+  },
+  "國立台中第一高級中學 (TCFSH)": {
+    "message": "Taichung Municipal Taichung First Senior High School (TCFSH)"
+  },
+  "高中": {
+    "message": "High school"
+  },
+  "KD Comics 漫畫工作室": {
+    "message": "KD Comics"
+  },
+  "關於本站：軟體工程師、產品經理、工程主管": {
+    "message": "About: Software Engineer, Product Manager, Engineering Manager"
+  },
+  "KD Chang 張凱迪，軟體工程師、PM 產品經理、工程主管。CoderBridge 創辦人、TechBridge Weekly 創辦人、《從零開始學 ReactJS》作者。": {
+    "message": "KD Chang is a software engineer, product manager and engineering manager, founder of CoderBridge and TechBridge Weekly, and author of a Chinese-language introduction to ReactJS."
+  },
+  "KD Chang 張凱迪": {
+    "message": "KD Chang"
+  },
+  "踏上人生的英雄旅程，不斷嘗試和進化，成為更好版本的自己": {
+    "message": "On a hero's journey through life: always trying, always evolving, becoming a better version of myself"
+  },
+  "Experience 經歷": {
+    "message": "Experience"
+  },
+  "Education 學歷": {
+    "message": "Education"
+  },
+  "Skills 技能": {
+    "message": "Skills"
+  },
+  "Contact 聯絡方式": {
+    "message": "Contact"
+  }
+}

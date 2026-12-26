@@ -1,0 +1,40 @@
+.wrapper {
+  position: relative;
+  display: inline-block;
+  margin-top: 0.75rem;
+}
+
+/* The globe sits inside the select, over its left padding */
+.icon {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b2ebf2;
+  pointer-events: none;
+}
+
+.select {
+  padding: 0.4rem 0.75rem 0.4rem 2.2rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: #fff;
+  background: #1f3335;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.select:hover,
+.select:focus-visible {
+  border-color: #4dd0e1;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

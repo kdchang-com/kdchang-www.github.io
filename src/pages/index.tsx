@@ -4,7 +4,8 @@ import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Head from "@docusaurus/Head";
 import Layout from "@theme/Layout";
-import { person, website } from "@site/seo/siteSchema";
+import { t, useIsEnglish } from "@site/src/i18n";
+import { person, personEn, website } from "@site/seo/siteSchema";
 import Heading from "@theme/Heading";
 import {
   Bookmark,
@@ -24,10 +25,10 @@ import styles from "./index.module.css";
    Data
 ────────────────────────────────────────────────────── */
 const stats = [
-  { number: "5+", label: "獨立開發的產品" },
+  { number: "5+", label: t("獨立開發的產品") },
   { number: "4,000+", label: "GitHub Stars" },
-  { number: "100+", label: "文章分享" },
-  { number: "5,500+", label: "追蹤者" },
+  { number: "100+", label: t("文章分享") },
+  { number: "5,500+", label: t("追蹤者") },
 ];
 
 type FeaturedProduct = {
@@ -43,25 +44,25 @@ const featuredProducts: FeaturedProduct[] = [
   {
     icon: BookOpen,
     image: "/img/projects/lifepicksbookstore.webp",
-    title: "LifePicks 人生推書店",
-    desc: "專為在人生路上感到徬徨、迷惘或卡關的你打造的虛擬獨立書店。無論你正探索自我、追求成長，這裡都有一本書在等著你。",
-    tags: ["選書電商", "閱讀"],
+    title: t("LifePicks 人生推書店"),
+    desc: t("專為在人生路上感到徬徨、迷惘或卡關的你打造的虛擬獨立書店。無論你正探索自我、追求成長，這裡都有一本書在等著你。"),
+    tags: [t("選書電商"), t("閱讀")],
     url: "https://www.lifepicksbookstore.com/",
   },
   {
     icon: Bookmark,
     image: "/img/projects/careertags.webp",
-    title: "CareerTags 職涯書籤",
-    desc: "瀏覽器擴充功能，幫助使用者一鍵收藏跨平台職缺和學習資源，系統化管理求職進度及職涯成長。",
-    tags: ["Chrome 擴充", "職涯發展"],
+    title: t("CareerTags 職涯書籤"),
+    desc: t("瀏覽器擴充功能，幫助使用者一鍵收藏跨平台職缺和學習資源，系統化管理求職進度及職涯成長。"),
+    tags: [t("Chrome 擴充"), t("職涯發展")],
     url: "https://www.careertags.com/",
   },
   {
     icon: Stamp,
     image: "/img/projects/explorestamp.webp",
-    title: "ExploreStamp 探索印記",
-    desc: "隨身的虛擬集章手冊。到博物館、古蹟、老車站、市集與夜市現場打卡，收集印章、記錄照片，並把旅程做成明信片分享。",
-    tags: ["旅遊 App", "集章打卡"],
+    title: t("ExploreStamp 探索印記"),
+    desc: t("隨身的虛擬集章手冊。到博物館、古蹟、老車站、市集與夜市現場打卡，收集印章、記錄照片，並把旅程做成明信片分享。"),
+    tags: [t("旅遊 App"), t("集章打卡")],
     url: "https://www.explorestamp.com/",
   },
   // {
@@ -83,31 +84,31 @@ type Article = {
 
 const featuredArticles: Article[] = [
   {
-    badge: "閱讀筆記",
-    title: "原子習慣：細微改變帶來巨大成就",
+    badge: t("閱讀筆記"),
+    title: t("原子習慣：細微改變帶來巨大成就"),
     excerpt:
-      "每天進步 1%，一年後你將進步 37 倍。透過建立系統而非依賴目標，打造持久的好習慣。",
+      t("每天進步 1%，一年後你將進步 37 倍。透過建立系統而非依賴目標，打造持久的好習慣。"),
     slug: "reading-notes-atomic-habits",
   },
   {
     badge: "AI / LLM",
-    title: "打造 LLM App 必懂的 10 個關鍵詞",
+    title: t("打造 LLM App 必懂的 10 個關鍵詞"),
     excerpt:
-      "從 RAG、Fine-tuning 到 Agent 架構，一次掌握構建大語言模型應用不可不知的核心概念。",
+      t("從 RAG、Fine-tuning 到 Agent 架構，一次掌握構建大語言模型應用不可不知的核心概念。"),
     slug: "about-llm-app-10-keywords",
   },
   {
-    badge: "職涯發展",
-    title: "PM 產品專案經理職涯發展全攻略",
+    badge: t("職涯發展"),
+    title: t("PM 產品專案經理職涯發展全攻略"),
     excerpt:
-      "從工程師到 PM 的轉型路徑、必備核心技能、職涯規劃思路，以及如何在職場中持續成長。",
+      t("從工程師到 PM 的轉型路徑、必備核心技能、職涯規劃思路，以及如何在職場中持續成長。"),
     slug: "product-manager-career-development-notes-01-overview",
   },
   {
-    badge: "知識管理",
-    title: "打造第二大腦：建構個人知識管理系統",
+    badge: t("知識管理"),
+    title: t("打造第二大腦：建構個人知識管理系統"),
     excerpt:
-      "如何把散落各處的想法、筆記與靈感，系統化整理成可隨時取用、持續累積的知識資產。",
+      t("如何把散落各處的想法、筆記與靈感，系統化整理成可隨時取用、持續累積的知識資產。"),
     slug: "reading-notes-building-a-second-brain",
   },
 ];
@@ -115,33 +116,33 @@ const featuredArticles: Article[] = [
 const categories = [
   {
     icon: Library,
-    title: "閱讀筆記 / 人生反思",
-    desc: "精選職場、心理勵志、商業管理等好書重點摘要與深度解析，幫助你發現人生意義",
+    title: t("閱讀筆記 / 人生反思"),
+    desc: t("精選職場、心理勵志、商業管理等好書重點摘要與深度解析，幫助你發現人生意義"),
   },
   {
     icon: Briefcase,
-    title: "職涯發展 / 個人成長",
-    desc: "從職場新鮮人到資深工作者的成長學習軌跡，探討技能提升、領導力與職場軟實力",
+    title: t("職涯發展 / 個人成長"),
+    desc: t("從職場新鮮人到資深工作者的成長學習軌跡，探討技能提升、領導力與職場軟實力"),
   },
   {
     icon: Clapperboard,
-    title: "電影心得 / 旅行遊記",
-    desc: "透過電影鏡頭觀察人性，從旅行見聞分享不同文化視角下的人生智慧與成長體悟",
+    title: t("電影心得 / 旅行遊記"),
+    desc: t("透過電影鏡頭觀察人性，從旅行見聞分享不同文化視角下的人生智慧與成長體悟"),
   },
 ];
 
 const newsletterReasons = [
   {
-    title: "閱讀學習精選心得",
-    desc: "透過一本好書和好課的核心觀點，分享閱讀學習心得與知識",
+    title: t("閱讀學習精選心得"),
+    desc: t("透過一本好書和好課的核心觀點，分享閱讀學習心得與知識"),
   },
   {
-    title: "職涯與人生成長反思",
-    desc: "分享個人成長、工程思維、領導管理心得與職涯發展建議",
+    title: t("職涯與人生成長反思"),
+    desc: t("分享個人成長、工程思維、領導管理心得與職涯發展建議"),
   },
   {
-    title: "產品開發與科技洞察",
-    desc: "產品開發、AI Agent、AI Coding 最新應用與實作分享",
+    title: t("產品開發與科技洞察"),
+    desc: t("產品開發、AI Agent、AI Coding 最新應用與實作分享"),
   },
 ];
 
@@ -159,13 +160,13 @@ function HomepageHeader() {
         <p className="hero__subtitle">{siteConfig.tagline}</p>
         <div className={styles.buttons}>
           <Link className="button button--secondary button--lg" to="/blog">
-            瀏覽最新文章
+            {t("瀏覽最新文章")}
           </Link>
           <Link
             className="margin-left--sm button button--success button--lg"
             to="/projects"
           >
-            探索產品專案
+            {t("探索產品專案")}
           </Link>
         </div>
       </div>
@@ -195,13 +196,13 @@ function FeaturedProductsSection() {
         <div className={styles.sectionCtaRow}>
           <div>
             <span className={styles.sectionEyebrow}>Products</span>
-            <h2 className={styles.sectionHeading}>我打造的產品</h2>
+            <h2 className={styles.sectionHeading}>{t("我打造的產品")}</h2>
             <p className={styles.sectionSubheading}>
-              用 Builder 思維，從零到一打造人們真正需要的產品與服務
+              {t("用 Builder 思維，從零到一打造人們真正需要的產品與服務")}
             </p>
           </div>
           <Link to="/projects" className={styles.sectionCtaLink}>
-            查看所有產品專案 →
+            {t("查看所有產品專案")} →
           </Link>
         </div>
         <div className={styles.productsGrid}>
@@ -238,7 +239,7 @@ function FeaturedProductsSection() {
                 <h3 className={styles.productTitle}>{p.title}</h3>
                 <p className={styles.productDesc}>{p.desc}</p>
                 <span className={styles.productBtn}>
-                  <ExternalLink size={15} aria-hidden /> 前往網站
+                  <ExternalLink size={15} aria-hidden /> {t("前往網站")}
                 </span>
               </div>
             </a>
@@ -254,9 +255,9 @@ function ContentCategoriesSection() {
     <section className={styles.categoriesSection}>
       <div className={styles.sectionWrapper}>
         <span className={styles.sectionEyebrow}>Content</span>
-        <h2 className={styles.sectionHeading}>內容主題</h2>
+        <h2 className={styles.sectionHeading}>{t("內容主題")}</h2>
         <p className={styles.sectionSubheading}>
-          透過閱讀、旅行和電影，一起解答職場與人生中的各種難題，成為更好的自己
+          {t("透過閱讀、旅行和電影，一起解答職場與人生中的各種難題，成為更好的自己")}
         </p>
         <div className={styles.categoriesGrid}>
           {categories.map((c) => (
@@ -279,13 +280,13 @@ function FeaturedArticlesSection() {
         <div className={styles.sectionCtaRow}>
           <div>
             <span className={styles.sectionEyebrow}>Blog</span>
-            <h2 className={styles.sectionHeading}>精選文章</h2>
+            <h2 className={styles.sectionHeading}>{t("精選文章")}</h2>
             <p className={styles.sectionSubheading}>
-              深度閱讀學習思考、職涯觀點、人生反思與產品開發心得，持續累積總結經驗與成長智慧
+              {t("深度閱讀學習思考、職涯觀點、人生反思與產品開發心得，持續累積總結經驗與成長智慧")}
             </p>
           </div>
           <Link to="/blog" className={styles.sectionCtaLink}>
-            瀏覽所有文章 →
+            {t("瀏覽所有文章")} →
           </Link>
         </div>
         <div className={styles.articlesGrid}>
@@ -298,7 +299,7 @@ function FeaturedArticlesSection() {
               <span className={styles.articleBadge}>{a.badge}</span>
               <h3 className={styles.articleTitle}>{a.title}</h3>
               <p className={styles.articleExcerpt}>{a.excerpt}</p>
-              <span className={styles.articleReadMore}>閱讀全文 →</span>
+              <span className={styles.articleReadMore}>{t("閱讀全文")} →</span>
             </Link>
           ))}
         </div>
@@ -312,9 +313,9 @@ function NewsletterSection() {
     <section className="newsletterSection">
       <div className="newsletterCard">
         <Mail className="newsletterIcon" size={40} strokeWidth={1.5} aria-hidden />
-        <h2 className="newsletterTitle">訂閱 KD Chang 的電子報</h2>
+        <h2 className="newsletterTitle">{t("訂閱 KD Chang 的電子報")}</h2>
         <p className="newsletterDesc">
-          加入超過 1,000 位讀者的個人成長學習社群：每週一封信成為更好的自己
+          {t("加入超過 1,000 位讀者的個人成長學習社群：每週一封信成為更好的自己")}
         </p>
         <div className={styles.nlReasonsGrid}>
           {newsletterReasons.map((r) => (
@@ -332,7 +333,7 @@ function NewsletterSection() {
           height="150"
           className="newsletterEmbed"
           style={{ border: "none", display: "block" }}
-          title="訂閱 KD Chang 的電子報"
+          title={t("訂閱 KD Chang 的電子報")}
         />
       </div>
     </section>
@@ -343,16 +344,18 @@ function NewsletterSection() {
    Page
 ────────────────────────────────────────────────────── */
 export default function Home(): ReactNode {
-  const title = "KD Chang 張凱迪｜閱讀筆記、產品開發與職涯成長";
+  const isEnglish = useIsEnglish();
+  const title = t("KD Chang 張凱迪｜閱讀筆記、產品開發與職涯成長");
   return (
-    <Layout description="KD Chang 張凱迪的個人網站。軟體工程師、產品經理與獨立開發者，分享 150 多篇好書閱讀筆記、產品管理與職涯發展心得、生成式 AI 學習整理，以及親手打造的產品與遊戲。">
+    <Layout
+      description={t("KD Chang 張凱迪的個人網站。軟體工程師、產品經理與獨立開發者，分享 150 多篇好書閱讀筆記、產品管理與職涯發展心得、生成式 AI 學習整理，以及親手打造的產品與遊戲。")}>
       <Head>
         <title>{title}</title>
         <meta property="og:title" content={title} />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
-            "@graph": [website, person],
+            "@graph": [website, isEnglish ? personEn : person],
           })}
         </script>
       </Head>

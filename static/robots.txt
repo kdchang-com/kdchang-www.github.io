@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.kdchang.com/sitemap.xml
+Sitemap: https://www.kdchang.com/en/sitemap.xml

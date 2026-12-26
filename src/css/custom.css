@@ -491,36 +491,143 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Better prose styles for blog articles */
+/* Prose styles for blog articles */
 .markdown {
-  --ifm-leading: 1.85;
-  font-size: 1.05rem;
+  --ifm-leading: 1.25rem; /* paragraph spacing: needs a unit */
+  font-size: 1.0625rem;
+  line-height: 1.85;
+  overflow-wrap: break-word;
 }
 
 .markdown h1,
 .markdown h2,
 .markdown h3 {
   font-family: var(--ifm-heading-font-family);
-  letter-spacing: -0.3px;
 }
 
-.markdown h2 {
-  margin-top: 2.5rem;
+.markdown > h2 {
+  font-size: 1.55rem;
+  margin: 3rem 0 1.25rem;
   padding-bottom: 0.5rem;
-  border-bottom: 2px solid var(--ifm-color-emphasis-200);
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
 }
 
+.markdown > h3 {
+  font-size: 1.3rem;
+  margin: 2.25rem 0 1rem;
+}
+
+.markdown > h4 {
+  font-size: 1.125rem;
+  margin: 1.75rem 0 0.75rem;
+}
+
+.markdown li + li {
+  margin-top: 0.5rem;
+}
+
+.markdown li > p {
+  margin: 0.75rem 0 0.4rem;
+}
+
+.markdown li > ul,
+.markdown li > ol {
+  margin: 0.4rem 0 0.75rem;
+}
+
+/* No italics: slanted Chinese characters are hard to read */
 .markdown blockquote {
+  margin: 1.75rem 0;
   border-left: 4px solid var(--ifm-color-primary);
   background: rgba(0, 96, 100, 0.04);
   border-radius: 0 8px 8px 0;
   padding: 1rem 1.5rem;
-  font-style: italic;
+  color: var(--ifm-color-emphasis-800);
+}
+
+/* Key phrases (see seo/remarkSeo.ts) */
+.markdown mark {
+  background: linear-gradient(transparent 62%, rgba(0, 188, 212, 0.24) 62%);
+  color: inherit;
+  font-weight: 500;
+  padding: 0 0.1em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.bookInfo {
+  margin: 1.75rem 0;
+  padding: 1.1rem 1.5rem;
+  background: var(--ifm-color-secondary);
+  border-radius: var(--ifm-global-radius);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.bookInfo__title {
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.bookInfo__label {
+  display: inline-block;
+  min-width: 5.5em;
   color: var(--ifm-color-emphasis-700);
 }
 
-[data-theme="dark"] .markdown blockquote {
-  background: rgba(77, 208, 225, 0.06);
+.markdown img {
+  border-radius: 8px;
+}
+
+/* Square book covers and quote cards otherwise fill the whole screen */
+.markdown img[alt$="書籍封面"],
+.markdown img[alt$="金句圖卡"] {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 1.75rem auto;
+  border-radius: 12px;
+}
+
+/* Blog list page */
+.blog-list-page main > header h1 {
+  font-size: 1.9rem;
+}
+
+.blog-list-page article h2 {
+  font-size: 1.5rem;
+  line-height: 1.45;
+}
+
+.blog-list-page article .markdown img[alt$="書籍封面"] {
+  max-width: 280px;
+  margin-left: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .markdown > h3 {
+    font-size: 1.2rem;
+  }
+
+  .markdown > h2 {
+    font-size: 1.4rem;
+    margin-top: 2.5rem;
+  }
+
+  .markdown ul,
+  .markdown ol {
+    padding-left: 1.4rem;
+  }
+
+  .blog-wrapper article header h1,
+  .blog-list-page main > header h1 {
+    font-size: 1.6rem;
+    line-height: 1.4;
+  }
+
+  .blog-list-page article h2 {
+    font-size: 1.3rem;
+  }
 }
 
 /* ============================================

@@ -24,6 +24,7 @@ export const person = {
     "https://www.slideshare.net/KaiDiChang/",
     "https://tech.kdchang.com",
     "https://labs.kdchang.com",
+    "https://comics.kdchang.com/",
   ],
 };
 
@@ -35,4 +36,14 @@ export const website = {
   alternateName: ["KD Chang", "kdchang.com"],
   inLanguage: "zh-TW",
   publisher: { "@id": PERSON_ID },
+};
+
+export const personEn = {
+  ...person,
+  url: `${SITE_URL}/en/about`,
+  description:
+    "Software engineer, product and project manager, and engineering manager. Author of a Chinese-language introduction to ReactJS, and founder of CoderBridge, TechBridge Weekly and HackNTU.",
+  jobTitle: ["Software Engineer", "Product Manager", "Engineering Manager"],
+  alumniOf: { "@type": "CollegeOrUniversity", name: "National Taiwan University" },
+  knowsAbout: ["Software development", "Product management", "Project management", "Agile", "Generative AI", "Career development"],
 };
