@@ -126,24 +126,36 @@ const contacts = [
     href: "https://www.kdchang.com",
   },
   {
-    label: "Tech Blog",
+    label: "Slides",
+    value: "slides.com/kd-chang",
+    href: "http://slides.com/kd-chang",
+  },
+];
+
+const kdSites = [
+  {
+    label: t("KD Tech 技術部落格"),
+    desc: t("用圖解動畫和動手做，把軟體開發與雲端技術講成白話"),
     value: "tech.kdchang.com",
     href: "https://tech.kdchang.com",
   },
   {
-    label: "Labs & Products",
+    label: t("KD LABs 產品實驗室"),
+    desc: t("打造解決人們工作和生活問題的產品"),
     value: "labs.kdchang.com",
     href: "https://labs.kdchang.com",
   },
   {
     label: t("KD Comics 漫畫工作室"),
+    desc: t("用漫畫，說職場、關係、旅行與人生的故事"),
     value: "comics.kdchang.com",
     href: "https://comics.kdchang.com/",
   },
   {
-    label: "Slides",
-    value: "slides.com/kd-chang",
-    href: "http://slides.com/kd-chang",
+    label: t("KD Games 遊戲"),
+    desc: t("免安裝、打開就能玩的原創瀏覽器遊戲"),
+    value: "games.kdchang.com",
+    href: "https://games.kdchang.com/",
   },
 ];
 
@@ -434,6 +446,31 @@ export default function About(): ReactNode {
               </span>
             ))}
           </div>
+        </section>
+
+        {/* KD Sites */}
+        <section className={styles.section}>
+          <div className={styles.sectionHeader}>
+            <Globe className={styles.sectionIcon} size={24} aria-hidden />
+            <h2 className={styles.sectionTitle}>{t("KD Sites 系列網站")}</h2>
+          </div>
+          <hr className={styles.divider} />
+          <ul className={styles.contactList}>
+            {kdSites.map((site) => (
+              <li key={site.href} className={styles.contactItem}>
+                <span className={styles.contactLabel}>{site.label}</span>
+                <span className={styles.siteDesc}>{site.desc}</span>
+                <a
+                  href={site.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.contactValue}
+                >
+                  {site.value}
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {/* Contact */}

@@ -392,6 +392,11 @@
   min-width: 60px;
 }
 
+.siteDesc {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
 .contactValue {
   font-size: 0.9rem;
   color: var(--ifm-color-primary);

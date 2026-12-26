@@ -25,6 +25,7 @@ export const person = {
     "https://tech.kdchang.com",
     "https://labs.kdchang.com",
     "https://comics.kdchang.com/",
+    "https://games.kdchang.com/",
   ],
 };
 
