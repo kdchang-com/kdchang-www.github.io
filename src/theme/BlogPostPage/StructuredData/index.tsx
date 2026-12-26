@@ -22,9 +22,13 @@ export default function BlogPostStructuredData(): ReactNode {
   const isEnglish = useIsEnglish();
   const book = (frontMatter as { book?: Book }).book;
 
+  const updated = (frontMatter as { last_update?: { date?: string | Date } })
+    .last_update?.date;
+
   const graph = [
     {
       ...post,
+      ...(updated && { dateModified: new Date(updated).toISOString() }),
       inLanguage: "zh-TW",
       author: person,
       publisher: { "@id": PERSON_ID },

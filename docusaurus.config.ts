@@ -19,6 +19,16 @@ const L = (zh: string, en: string) => (isEnglish ? en : zh);
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 // Function to read blog post date from frontmatter
+// `last_update.date`, set by hand when a post is substantially revised
+function getBlogPostUpdate(slug: string): string | null {
+  const file = path.join(__dirname, "blog", `${slug}.md`);
+  if (!fs.existsSync(file)) return null;
+  const match = fs
+    .readFileSync(file, "utf-8")
+    .match(/^---\n[\s\S]*?\nlast_update:\n\s+date:\s*(\S+)[\s\S]*?\n---/);
+  return match?.[1] ?? null;
+}
+
 function getBlogPostDate(slug: string): string | null {
   try {
     const blogPath = path.join(__dirname, "blog", `${slug}.md`);
@@ -150,7 +160,8 @@ const config: Config = {
             const items = await defaultCreateSitemapItems(rest);
             return items.map((item) => {
               const slug = item.url.match(/\/blog\/([^/]+)$/)?.[1];
-              const date = slug && getBlogPostDate(slug);
+              const date =
+                slug && (getBlogPostUpdate(slug) ?? getBlogPostDate(slug));
               return { ...item, lastmod: date ? date.slice(0, 10) : null };
             });
           },
