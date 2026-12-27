@@ -20,6 +20,7 @@ export const person = {
     "https://twitter.com/kaidichang",
     "https://www.facebook.com/kdchang.life",
     "https://www.instagram.com/kdchang.life",
+    "https://www.threads.com/@kdchang.life",
     "https://kdchang.substack.com/",
     "https://www.slideshare.net/KaiDiChang/",
     "https://tech.kdchang.com",

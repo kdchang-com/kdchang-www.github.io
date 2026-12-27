@@ -347,6 +347,10 @@ const config: Config = {
               label: "Follow us on Instagram",
               href: "https://www.instagram.com/kdchang.life",
             },
+            {
+              label: "Follow us on Threads",
+              href: "https://www.threads.com/@kdchang.life",
+            },
           ],
         },
         {
